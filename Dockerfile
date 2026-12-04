@@ -1,4 +1,4 @@
-FROM nginx:1.31.9-alpine
+FROM nginx:1.31.10-alpine
 
 # Remove default nginx config and page
 RUN rm /etc/nginx/conf.d/default.conf /usr/share/nginx/html/*
